@@ -1,0 +1,120 @@
+{
+    "🗡️ Svarog Code Development Environment 🗡️": "Настройки для разработки Svarog Code",
+
+    // 🛠️ Основные настройки
+    "files.associations": {
+        "*.svarog": "svarog"
+    },
+
+    // 🎨 Цветовая схема для Svarog файлов
+    "editor.tokenColorCustomizations": {
+        "[Svarog Theme]": {
+            "comments": "#8B7355",
+            "keywords": "#FF6B35",
+            "strings": "#98C379",
+            "numbers": "#D19A66",
+            "types": "#E06C75"
+        }
+    },
+
+    // ⚙️ Настройки Python
+    "python.defaultInterpreterPath": "./svarog_env/Scripts/python.exe",
+    "python.linting.enabled": true,
+    "python.linting.pylintEnabled": true,
+    "python.formatting.provider": "black",
+
+    // 🗂️ Исключения из поиска
+    "files.exclude": {
+        "**/__pycache__": true,
+        "**/*.pyc": true,
+        "**/svarog_env": true,
+        "**/build": true
+    },
+
+    // 🏃 Конфигурации запуска
+    "launch": {
+        "version": "0.2.0",
+        "configurations": [
+            {
+                "name": "🗡️ Run Svarog Interpreter",
+                "type": "python",
+                "request": "launch",
+                "program": "${workspaceFolder}/svarog_runner.py",
+                "args": ["${file}"],
+                "console": "integratedTerminal",
+                "cwd": "${workspaceFolder}"
+            },
+            {
+                "name": "🧪 Test Svarog Interpreter",
+                "type": "python",
+                "request": "launch",
+                "program": "${workspaceFolder}/test_interpreter.py",
+                "console": "integratedTerminal",
+                "cwd": "${workspaceFolder}"
+            },
+            {
+                "name": "📜 Run Simple Demo",
+                "type": "python",
+                "request": "launch",
+                "program": "${workspaceFolder}/svarog_runner.py",
+                "args": ["examples/simple_demo.svarog"],
+                "console": "integratedTerminal",
+                "cwd": "${workspaceFolder}"
+            }
+        ]
+    },
+
+    // 🧪 Настройки тестирования
+    "python.testing.pytestArgs": [
+        "tests"
+    ],
+    "python.testing.unittestEnabled": false,
+    "python.testing.pytestEnabled": true,
+
+    // 📝 Настройки форматирования
+    "editor.formatOnSave": true,
+    "editor.formatOnType": true,
+
+    // 🔍 Настройки поиска
+    "search.exclude": {
+        "**/node_modules": true,
+        "**/svarog_env": true,
+        "**/build": true
+    },
+
+    // 💡 Рекомендации
+    "emmet.includeLanguages": {
+        "svarog": "html"
+    },
+
+    // 🎯 Расширения для разработки Svarog Code
+    "recommendations": [
+        "ms-python.python",
+        "ms-python.black-formatter",
+        "ms-python.pylint",
+        "redhat.vscode-yaml",
+        "ms-vscode.vscode-json",
+        "yzhang.markdown-all-in-one"
+    ],
+
+    // ⚔️ Специфичные настройки для Svarog файлов
+    "[svarog]": {
+        "editor.insertSpaces": true,
+        "editor.tabSize": 4,
+        "editor.wordWrap": "on",
+        "editor.quickSuggestions": {
+            "comments": "off",
+            "strings": "off",
+            "other": "off"
+        }
+    },
+
+    // 🌟 Настройки рабочей области
+    "window.title": "🗡️ Svarog Code - ${activeEditorMedium}${separator}${rootName}",
+    "workbench.colorCustomizations": {
+        "titleBar.activeBackground": "#2D1B69",
+        "titleBar.activeForeground": "#FFFFFF",
+        "statusBar.background": "#1A1A2E",
+        "statusBar.foreground": "#FFFFFF"
+    }
+}
